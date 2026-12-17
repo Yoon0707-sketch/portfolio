@@ -282,6 +282,7 @@ a:hover .ht img, .ht.reveal:hover img { filter: none; transform: scale(1.03); }
 .mp-safe { list-style: none; margin: 20px 0 18px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
 .mp-safe li { font-size: 14.5px; line-height: 1.65; color: #3a3936; }
 .mp-safe b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+.detail > div { min-width: 0; }
 .ktable-wrap { overflow-x: auto; }
 .ktable { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 14px; line-height: 1.55; }
 .ktable th { text-align: left; font-family: var(--sans); font-size: 11.5px; font-weight: 600; letter-spacing: .1em; color: var(--mute); padding: 10px 10px; border-bottom: 1.5px solid var(--ink); }
@@ -558,7 +559,7 @@ footer .small { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid #2
       <div><p class="when">2026 Spring · 비즈니스 프로그래밍3</p><b>YOU-TURN 유튜브 취향 타임라인 서비스</b><p>알고리즘 필터 버블에 갇혀 잊힌 예전 취향을 상기시켜 주는 서비스의 사업계획서를 제작했습니다. YouTube Data API 호출을 통해 경쟁사 분석부터 리스크까지 기획했습니다.</p><span class="more">View Project →</span></div>
       <div class="ht"><img src="assets/work/yt_cover.jpg" alt="YOU-TURN 발표 표지" width="1100" height="618" loading="lazy"></div></a>
     <a href="#kyobo"><span class="no">04</span>
-      <div><p class="when">2026 Fall · 캡스톤디자인</p><b>KYOBO:ON 교보생명 신입사원 온보딩</b><p>신입사원의 이탈을 데이터로 확인한 뒤 입사 후 6개월 적응을 돕는 집합교육, 멘토링 활동을 설계하고 웹사이트로 구현했습니다. 교보생명 외 다른 기업에도 적용할 수 있는 범용적 온보딩 프로그램을 기획하고자 하였습니다.</p><span class="more">View Project →</span></div>
+      <div><p class="when">2026 Fall · 캡스톤디자인</p><b>KYOBO:ON 교보생명 신입사원 온보딩</b><p>신입사원의 이탈을 데이터로 확인한 뒤 발령 후 6개월 적응을 돕는 12차시 교육과 팀 멘토링을 설계하고 웹사이트로 구현했습니다. 교보생명 외 다른 기업에도 적용할 수 있는 범용적 온보딩 프로그램을 기획하고자 하였습니다.</p><span class="more">View Project →</span></div>
       <div class="ht"><img src="assets/work/kyobo_on_poster.jpg" alt="KYOBO:ON 온보딩 프로그램 표지" width="1086" height="1448" loading="lazy" style="object-position:50% 6%"></div></a>
   </div>
 </div>
@@ -573,48 +574,48 @@ footer .small { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid #2
     <a class="back more" href="#projects">← All Projects</a>
     <div>
       <h3>Overview</h3>
-      <p class="lead">가상의 교보생명 HR팀이라고 가정한 뒤 신입사원을 위한 온보딩 프로그램을 기획했습니다. 6개월 집중 지원과 입사 1년 점검으로, 적응 기간을 혼자 버티지 않도록 하는 관계 중심의 온보딩입니다. 집합 교육, 멘토링, 동기 조별 활동을 하나의 흐름으로 묶었고, 교육과정 설계부터 운영에 필요한 웹사이트까지 직접 제작했습니다.</p>
-      <div class="nums"><div><b>12</b><span>차시 교육과정</span></div><div><b>6개월</b><span>집중 지원 + 입사 1년 점검</span></div><div><b>100명</b><span>본사 · 현장 신입사원</span></div></div>
+      <p class="lead">가상의 교보생명 HR팀이라고 가정한 뒤 신입사원을 위한 온보딩 프로그램을 기획했습니다. 발령이 나면 동기는 흩어지고 멘토 관계는 끊기기 쉽습니다. 교보가 발령 전에 잘 운영하는 육성을 발령 후 6개월까지 잇는 관계 중심의 온보딩입니다. 전원 집합, 권역, 온라인 교육과 팀 멘토링을 하나의 흐름으로 묶었고, 교육과정 설계부터 운영에 필요한 웹사이트까지 직접 제작했습니다.</p>
+      <div class="nums"><div><b>12</b><span>차시 교육과정</span></div><div><b>6개월</b><span>사령식 이후 + 1년 시점 점검</span></div><div><b>100명</b><span>본사 · 현장 신입사원</span></div></div>
       <h3>What I Did</h3>
       <p class="hint">항목을 누르면 자세한 내용이 열립니다.</p>
       <div class="did">
-        <details><summary>멘토링 활동 전체 기획</summary><p>같은 부서 선배 1:1 매칭부터 6회 멘토링, 평가, 활동비 정산까지 운영 전 과정을 짰습니다.</p></details>
+        <details><summary>멘토링 활동 전체 기획</summary><p>신입 100명을 본사 · 현장 혼합 16팀으로 묶는 팀 멘토링을 기획했습니다. 멘토 선발과 수강신청, 배정부터 6회 운영, 평가, 활동비 정산까지 전 과정을 짰습니다.</p></details>
         <details><summary>평가 지표와 루브릭 설계</summary><p>Kirkpatrick 4단계에 맞춰 지표를 정하고, 루브릭과 행동 관찰 체크리스트를 만들었습니다.</p></details>
         <details><summary>홈페이지 전체 제작</summary><p>신입사원·멘토·팀장·인사팀이 각자 필요한 화면을 보는 사이트를 만들었습니다.</p></details>
-        <details><summary>가상 시뮬레이션 운영</summary><p>가상 명단으로 12차시와 멘토링을 네 차례 돌려 보며 점검 사항 160여 건을 찾아 정리했습니다.</p></details>
+        <details><summary>가상 시뮬레이션 운영</summary><p>가상 명단으로 12차시와 멘토링을 네 차례 돌려 보며 점검 사항 300건을 찾아 정리했습니다.</p></details>
         <details><summary>데이터 및 근거 조사</summary><p>자료조사 자동화 하네스를 직접 설계해 여섯 가지 자료조사 내용을 설계 결정에 반영했습니다.</p></details>
-        <details><summary>전체 피드백 · 정리</summary><p>팀원 작업물 전체에 피드백을 주고 하나로 정리했습니다.</p></details>
+        <details><summary>전체 피드백 · 정리</summary><p>팀원 작업물 전체에 피드백을 주고, 노션에 하나로 정리했습니다.</p></details>
       </div>
       <h3>Evidence — 근거를 찾아 설계에 반영</h3>
       <p class="mp-lead">설계하면서 생긴 질문을 직접 만든 자료조사 하네스로 조사했습니다. 항목을 누르면 한 줄 답과 근거, 설계에 반영한 내용이 열립니다.</p>
       <div class="did ev-q">
         <details><summary>왜 온보딩을 6개월이나 하는가</summary><div>
-          <p class="ev-ans">6개월은 적응이 끝나는 기간이 아니라 집중 지원이 필요한 최소 기간입니다. 그래서 ‘6개월 집중 지원 + 입사 1년 점검’으로 설계했습니다.</p>
+          <p class="ev-ans">6개월은 적응이 끝나는 기간이 아니라 집중 지원이 필요한 최소 기간입니다. 그래서 발령 후 6개월을 집중 지원하고 1년 시점에 다시 확인하도록 설계했습니다.</p>
           <ol class="ev-list"><li><b>적응은 6개월에 끝나지 않는다</b><span>Microsoft 신입 11,083명의 업무 네트워크가 24주 뒤에도 기존 직원보다 작았습니다.</span></li><li><b>퇴사 위험은 첫해에 크다</b><span>500대 기업 신규 입사자의 16.1%가 1년 안에 퇴사했습니다.</span></li><li><b>나눠 배우면 더 오래 남는다</b><span>나눠 진행한 교육이 몰아서 한 교육보다 지식 점수가 높았습니다(연구 9편 종합). 절차 기술은 차이가 없었습니다.</span></li></ol>
-          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>6개월간 월 2회로 나눠 진행하고, 조직 몰입·업무 독립성(L4)은 입사 1년 시점에 확인합니다. 경력직 신입도 같은 기간 참여합니다.</dd></div><div><dt>보완안</dt><dd>9개월 시점에 멘토 1회 만남이나 짧은 설문으로 가볍게 리마인드합니다.</dd></div></dl>
+          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>12차시를 6개월간 월 2회로 나눠 이해, 실천, 성장 3단계로 진행하고, 1년 유지율(L4)은 1년 시점에 확인합니다.</dd></div><div><dt>보완안</dt><dd>9개월 시점에 멘토 1회 만남이나 짧은 설문으로 가볍게 리마인드합니다.</dd></div></dl>
           <p class="ev-lim">6개월과 12개월을 직접 비교한 연구는 없어, ‘월 2회’ 같은 숫자 자체를 근거로 내세우지 않았습니다.</p>
           <p class="ev-src">출처 · <a href="https://doi.org/10.1145/3543507.3583400" target="_blank" rel="noopener">Yu 외, 2023 (Microsoft)</a> · <a href="https://v.daum.net/v/20240402030213768" target="_blank" rel="noopener">동아일보, 2024</a> · <a href="https://doi.org/10.2196/57760" target="_blank" rel="noopener">Martinengo 외, 2024, JMIR</a></p>
         </div></details>
         <details><summary>관계 중심 온보딩은 무엇이 다른가</summary><div>
           <p class="ev-ans">멘토링 같은 관계 제도는 이미 흔합니다. 차별점은 관계가 실제로 생기는지까지 설계하고 확인한다는 점입니다.</p>
           <ol class="ev-list"><li><b>제도는 이미 있다</b><span>500대 기업 중 온보딩을 운영하지 않는 곳은 3.8%, 멘토링 시행은 71.4%였습니다.</span></li><li><b>강조점은 문화·비전 전달</b><span>같은 조사에서 기업이 온보딩에서 강조한 것은 조직문화(84.2%)와 비전(67.3%)이었습니다.</span></li><li><b>멘토를 붙여도 관계는 저절로 생기지 않는다</b><span>배정된 멘토는 신입과 깊은 유사성을 느낄 때만 정보를 더 나눴습니다(99쌍).</span></li></ol>
-          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>조를 1·5·9차시에 바꿔 6개월간 다른 부서 동기 약 15명과 활동하고, 팀 밖 선배를 멘토로 붙입니다. 경력직 신입도 멘토링을 받고, 6차시 관계 지도와 팀장 행동 관찰로 관계가 생겼는지 확인합니다.</dd></div></dl>
+          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>본사와 현장 동기를 한 조에 섞고, 멘토 1명과 멘티 최대 8명을 부서와 지역을 넘는 팀으로 묶었습니다. 6차시 관계 지도와 팀장 행동 관찰로 관계가 생겼는지 확인합니다.</dd></div></dl>
           <p class="ev-lim">조기 퇴사 이유로 직무 적합성(58.9%)이 인간관계(23.4%)보다 많이 꼽혀, 관계를 퇴사의 주원인으로 내세우지 않았습니다.</p>
           <p class="ev-src">출처 · <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=16352" target="_blank" rel="noopener">고용노동부, 2024</a> · <a href="https://doi.org/10.1016/j.jvb.2020.103519" target="_blank" rel="noopener">Zheng 외, 2021</a> · <a href="https://doi.org/10.1177/01492063241277168" target="_blank" rel="noopener">Bauer 외, 2025</a></p>
         </div></details>
-        <details><summary>멘토 보상, 인사고과 반영이 맞는가</summary><div>
-          <p class="ev-ans">인사고과 반영은 틀린 선택이 아닙니다. 다만 점수로 촘촘히 매기기보다 가볍게 반영하고, 업무시간 인정과 공개 인정을 함께 주는 쪽이 근거에 더 맞았습니다.</p>
+        <details><summary>멘토 보상, 인사고과에 넣어야 하나</summary><div>
+          <p class="ev-ans">고과에 넣는 사례도 있지만 꼭 필요하지는 않았습니다. 업무시간 인정과 공개 인정만으로도 멘토 참여가 늘었다는 근거에 맞춰, 고과에는 반영하지 않기로 했습니다.</p>
           <ol class="ev-list"><li><b>고과 반영 사례가 있다</b><span>멘토링을 보상하는 해외 조직의 25%가 승진에 반영하고, 국내에는 SK하이닉스 사례가 있습니다.</span></li><li><b>업무시간 인정이 참여를 높인다</b><span>멘토링 시간을 업무로 인정하자 멘토 참여 의향이 유의하게 올랐습니다(무작위 실험).</span></li><li><b>공개 인정만으로도 움직인다</b><span>공개 시상을 도입하자 멘토 자원자가 12% 늘었습니다.</span></li></ol>
-          <dl class="ev-apply"><div><dt>보완안</dt><dd>고과는 6회 이행과 보고서 제출을 정식 업무로 기록하는 정도로 두고, 월 1회 멘토링을 근무시간으로 인정합니다. 수료식에서 멘토 전원에게 인증서를 주고, 금전 수당은 늘리지 않습니다.</dd></div></dl>
-          <p class="ev-lim">보상이 있으면 도움이 가장 필요한 신입을 덜 맡으려 했다는 연구도 있어, 멘티 평가를 고과 점수에 크게 넣지 않도록 했습니다.</p>
+          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>멘토링을 업무시간으로 인정하고, 6회를 모두 채운 멘토에게 유급휴가 2일을 줍니다. 12차시 수료식에서는 감사패로 공개 인정합니다.</dd></div></dl>
+          <p class="ev-lim">보상이 있으면 도움이 가장 필요한 신입을 덜 맡으려 했다는 연구도 있어, 보상을 키우는 것이 늘 답은 아닙니다.</p>
           <p class="ev-src">출처 · <a href="https://njbia.org/survey-more-organizations-support-mentoring-programs/" target="_blank" rel="noopener">ATD Survey, 2023</a> · <a href="https://doi.org/10.33423/jop.v19i3.2148" target="_blank" rel="noopener">Voetmann & Kendall, 2019</a> · <a href="https://extranet.sioe.org/uploads/sioe2026/castro-2026-01-07_977.pdf" target="_blank" rel="noopener">Castro 외, 2026</a></p>
         </div></details>
         <details><summary>온보딩 비용, 투자할 만한가</summary><div>
-          <ul class="ev-stats"><li><b>7,728만 원</b>총비용</li><li><b>129만 원</b>1인당</li><li><b>93%</b>멘토링 활동비</li><li><b>약 4명</b>본전 기준</li></ul>
-          <p class="ev-ans">효용은 얻을 수 있지만 여유는 크지 않습니다. 초기안 60명 기준으로, 1년 안에 그만둘 신입을 약 4명 더 붙잡으면 본전입니다.</p>
-          <ol class="ev-list"><li><b>잔류 효과</b><span>온보딩 참여자는 잔류 확률(오즈)이 평균 1.46배 높았습니다(현장실험 83건 종합).</span></li><li><b>손익분기</b><span>퇴사 1명당 손실을 2천만 원으로 잡으면, 기준 퇴사율 30%에서는 약 4.4명이 더 남아 본전을 넘고, 대기업 기준 16.1%에서는 약 2.7명으로 못 미칩니다.</span></li><li><b>‘1인 육성에 1억 원’은 사실이 아니다</b><span>1억 원대 수치는 출처가 분명하지 않았고, 국내 측정치는 2013년 경총 조사의 5,960만 원(2026년 물가 약 7,700만 원)이었습니다.</span></li></ol>
-          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>업무 방식 안내, 주도성 장려, 관계 형성, 대면 진행, 분산 진행 등 효과를 키우는 다섯 조건을 모두 갖췄고, 집합교육은 1인당 약 8.8만 원입니다.</dd></div><div><dt>보완안</dt><dd>퇴사율 기준선을 교보 실제 1년 퇴사율로 바꾸고, L4 평가에 1년 잔류율을 넣어 손익을 실제 데이터로 확인합니다.</dd></div></dl>
-          <p class="ev-lim">1.46배는 ‘프로그램 없음’과 비교한 값이라, 기존 직무 온보딩이 있는 회사에서는 추가 효과가 더 작을 수 있습니다.</p>
+          <ul class="ev-stats"><li><b>4,654만 원</b>총비용</li><li><b>약 47만 원</b>1인당</li><li><b>84%</b>멘토링 비중</li><li><b>약 3명</b>본전 기준</li></ul>
+          <p class="ev-ans">투자할 만합니다. 1년 안에 그만둘 신입을 100명 중 약 3명 더 붙잡으면 운영비는 본전입니다.</p>
+          <ol class="ev-list"><li><b>잔류 효과</b><span>온보딩 참여자는 잔류 확률(오즈)이 평균 1.46배 높았습니다(현장실험 83건 종합).</span></li><li><b>손익분기</b><span>퇴사 1명당 손실을 2천만 원으로 잡으면, 기준 퇴사율 30%에서는 약 7.3명, 대기업 기준 16.1%에서는 약 4.5명이 더 남을 것으로 추정돼 모두 본전을 넘습니다.</span></li><li><b>‘1인 육성에 1억 원’은 사실이 아니다</b><span>1억 원대 수치는 출처가 분명하지 않았고, 국내 측정치는 2013년 경총 조사의 5,960만 원(2026년 물가 약 7,700만 원)이었습니다.</span></li></ol>
+          <dl class="ev-apply"><div><dt>설계에 반영</dt><dd>업무 방식 안내, 주도성 장려, 관계 형성, 대면 진행, 분산 진행 등 효과를 키우는 다섯 조건을 모두 갖췄고, 12차시 교육 운영비는 1인당 약 7.3만 원입니다.</dd></div><div><dt>보완안</dt><dd>퇴사율 기준선을 교보 실제 1년 퇴사율로 바꾸고, L4의 1년 유지율로 손익을 실제 데이터로 확인합니다.</dd></div></dl>
+          <p class="ev-lim">총비용에는 인건비, 홈페이지 · 콘텐츠 개발비, 사내 시설 장소비, 7 · 12차시 교통비와 숙박비가 빠져 있습니다. 1.46배는 ‘프로그램 없음’과 비교한 값이라, 기존 직무 온보딩이 있는 회사에서는 추가 효과가 더 작을 수 있습니다.</p>
           <p class="ev-src">출처 · <a href="https://doi.org/10.1037/bul0000422" target="_blank" rel="noopener">Liu 외, 2024, Psychological Bulletin</a> · <a href="https://v.daum.net/v/20240402030213768" target="_blank" rel="noopener">동아일보, 2024</a> · <a href="https://www.sidae.com/article/2015031920288054133" target="_blank" rel="noopener">시대, 2015 (경총 조사)</a></p>
         </div></details>
         <details><summary>왜 AI 교육은 넣지 않았나</summary><div>
@@ -626,47 +627,41 @@ footer .small { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid #2
       </div>
       <p class="knote">근거마다 확실성을 함께 따져, 직접 검증되지 않은 숫자는 설득 근거로 내세우지 않았습니다.</p>
       <h3>Mentoring Plan</h3>
-      <p class="mp-lead">첫해 퇴사 위험이 큰 입사 후 6개월 동안, 같은 부서 선배가 1:1로 곁에서 집합교육 내용을 각자의 부서 상황에 맞게 적용하도록 돕습니다.</p>
+      <p class="mp-lead">멘토 한 명이 아니라, 멘토와 동기가 함께 돕습니다. 발령으로 흩어진 신입 100명을 본사 · 현장 혼합 16팀으로 다시 묶어 6개월 동안 여섯 번 만납니다.</p>
       <dl class="mp-facts">
-        <div><dt>매칭</dt><dd>같은 부서 입사 3~5년 차 선배와 1:1 (멘토가 부족하면 1:2)</dd></div>
-        <div><dt>횟수</dt><dd>6개월 동안 월 1회 이상, 최소 6회</dd></div>
-        <div><dt>연계</dt><dd>회차마다 같은 달 집합교육 2개 차시와 연결</dd></div>
-        <div><dt>지원</dt><dd>1쌍에 월 20만 원 활동비, 멘토는 인사고과 반영</dd></div>
+        <div><dt>구성</dt><dd>멘토 1명에 멘티 5~7명 (최대 8명)</dd></div>
+        <div><dt>멘토</dt><dd>본사와 현장을 거친 고성과 선배 16명</dd></div>
+        <div><dt>배정</dt><dd>멘티가 1~3지망 수강신청, 지망순 배정 (넘치면 추첨)</dd></div>
+        <div><dt>횟수</dt><dd>6개월 동안 6회, 회당 60분 (3회는 대면)</dd></div>
+        <div><dt>진행</dt><dd>체크인 5분, 공통 질문 20분, 요청 주제 30분, 다음 약속 5분</dd></div>
+        <div><dt>지원</dt><dd>1인 1회 5만 원 활동비, 업무시간 인정</dd></div>
       </dl>
       <ol class="mp-steps">
-        <li><b>관계 시작</b><span>1~2차시 연계</span></li>
-        <li><b>일하는 방식</b><span>3~4차시 연계</span></li>
-        <li><b>고객과 협업</b><span>5~6차시 연계</span></li>
-        <li><b>중간 점검</b><span>7~8차시 연계</span></li>
-        <li><b>성장</b><span>9~10차시 연계</span></li>
-        <li><b>마무리</b><span>11~12차시 연계</span></li>
+        <li><b>인턴에서 신입으로</b><span>1차시 연계</span></li>
+        <li><b>내 자리의 일과 사람</b><span>2 · 4차시 연계</span></li>
+        <li><b>기대와 현실</b><span>7차시 연계</span></li>
+        <li><b>보이지 않는 규칙</b><span>5 · 6 · 8차시 연계</span></li>
+        <li><b>나의 성장 경로</b><span>9 · 10차시 연계</span></li>
+        <li><b>1년 차를 향해</b><span>12차시 연계</span></li>
       </ol>
       <ul class="mp-safe">
-        <li><b>익명 멘토 평가</b>같은 부서 선배를 부담 없이 평가하도록 결과는 인사팀만 봅니다.</li>
-        <li><b>적응 신호</b>멘토가 매달 네 영역의 행동 단계를 고르고, '지원 필요'가 나오면 인사팀이 1주 안에 면담합니다.</li>
-        <li><b>비밀 유지</b>대화 내용은 보고서에 적지 않고, 멘티의 팀장에게도 전하지 않습니다.</li>
-        <li><b>교체 창구</b>2회 이후 4회 전까지 누구나 비공개로 멘토 교체를 요청할 수 있습니다.</li>
+        <li><b>인사평가와 분리</b>참여와 준비만 보고, 대화 내용과 능력은 평가하지 않습니다.</li>
+        <li><b>대화는 기록하지 않음</b>활동지에는 날짜, 참석자, 공통 질문 여부, 다음 약속만 적습니다.</li>
+        <li><b>팀장에게 공유하지 않음</b>멘티 활동지와 보고서는 인사팀 채점에만 씁니다.</li>
+        <li><b>예비 멘토</b>문제가 생기면 팀은 그대로 두고 예비 멘토가 이어받습니다.</li>
       </ul>
-      <a class="more" href="https://peach-primula-0e5.notion.site/KYOBO-ON-40a2e3b3723081f4a4b5f9d86a553508" target="_blank" rel="noopener">멘토링 기획안 전체 보기 ↗</a>
       <h3>Evaluation — Kirkpatrick 4단계</h3>
       <p class="hint">반응에서 조직 성과까지, 단계마다 다른 도구로 확인하도록 지표를 정했습니다.</p>
       <div class="ktable-wrap"><table class="ktable">
-        <thead><tr><th>단계</th><th>무엇을 보나</th><th>도구</th><th>기준</th><th>시점</th></tr></thead>
+        <thead><tr><th>단계</th><th>무엇을 보나</th><th>도구</th><th>시점</th></tr></thead>
         <tbody>
-          <tr><td><b>L1</b> 반응</td><td>멘토링이 도움이 됐는가</td><td>멘토 평가, 만족도 설문</td><td>5점 중 평균 4.0 이상</td><td>매월 · 6회 후</td></tr>
-          <tr><td><b>L2</b> 학습</td><td>회차별 필수 내용을 다뤘는가</td><td>월별 보고서의 필수 내용 체크</td><td>수행률 80% 이상</td><td>매월</td></tr>
-          <tr><td><b>L3</b> 행동</td><td>적응 행동이 늘었는가</td><td>적응도 자가진단, 팀장 행동 관찰 체크리스트</td><td>사후 점수가 사전보다 상승</td><td>1 · 4 · 6회</td></tr>
-          <tr><td><b>L4</b> 결과</td><td>조직 성과로 이어졌는가</td><td>조직 몰입 설문, 6회 완료 비율, 6개월·1년 퇴사율</td><td>이전 기수보다 개선</td><td>수료 시 · 입사 1년</td></tr>
+          <tr><td><b>L1</b> 반응</td><td>차시가 도움이 됐는가</td><td>차시별 만족도 (QR)</td><td>매 차시</td></tr>
+          <tr><td><b>L2</b> 학습</td><td>배운 것을 결과물로 보여 주는가</td><td>12차시 활동지 루브릭, 사전 · 사후 퀴즈</td><td>매 차시 · 1 · 12차시</td></tr>
+          <tr><td><b>L3</b> 행동</td><td>현업에서 실천하고 적응하는가</td><td>팀장 행동 관찰 체크리스트, 사후 미션, 적응 지표</td><td>3 · 6개월 · 매 차시 뒤 · 1 · 7 · 12차시</td></tr>
+          <tr><td><b>L4</b> 결과</td><td>조직에 남아 정착했는가</td><td>1년 유지율 (1년 내 이직 의도는 참고)</td><td>1년 시점</td></tr>
         </tbody>
       </table></div>
-      <p class="knote">퇴사율은 온보딩과 멘토링의 통합 성과로 보고, 멘토 평가 상위·하위 쌍의 변화를 비교해 멘토링의 기여를 보완합니다.</p>
-      <h3>Materials</h3>
-      <div class="gallery">
-        <figure><img src="assets/work/kyobo_on_poster.jpg" alt="KYOBO:ON 온보딩 프로그램 포스터" width="1086" height="1448" loading="lazy" style="object-position:50% 20%"><figcaption>프로그램 안내 포스터</figcaption></figure>
-        <figure><img src="assets/work/kyobo_l1.jpg" alt="1차시 교보를 만나다 강의 표지" width="1600" height="900" loading="lazy"><figcaption>1차시 강의안 · 교보를 만나다</figcaption></figure>
-        <figure><img src="assets/work/kyobo_l4.jpg" alt="4차시 내 부서의 업무 지도 강의 표지" width="1600" height="900" loading="lazy"><figcaption>4차시 강의안 · 내 부서의 업무 지도</figcaption></figure>
-        <figure><img src="assets/work/kyobo_ot_mentee.png" alt="KYOBO:ON 멘토링 오리엔테이션 카드 표지" width="1080" height="1350" loading="lazy"><figcaption>멘토링 오리엔테이션 카드</figcaption></figure>
-      </div>
+      <p class="knote">본사 배치자와 현장 배치자를 나눠 비교하고, ‘퇴사를 줄인다’가 아니라 적응 지표의 변화로 효과를 말합니다.</p>
     </div>
     <aside class="side">
       <dl><dt>기간</dt><dd>2026년 2학기</dd><dt>구분</dt><dd>캡스톤디자인</dd><dt>대상</dt><dd>교보생명 신입사원</dd><dt>팀</dt><dd>캡스톤 4인 팀, 전체 작업의 절반 담당</dd><dt>수상</dt><dd>창의인재개발학과 제17회 학술제 최우수상 (2026.11.26, 발표 3인 팀 팀장)</dd><dt>키워드</dt><dd>교육과정 설계, 온보딩, 멘토링</dd></dl>
